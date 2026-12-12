@@ -4338,6 +4338,7 @@ video {
 }
 .x-icon-btn {
   position: absolute;
+  z-index: 10;
   width: 40px;
   height: 40px;
   border-radius: 50%;
@@ -4370,6 +4371,7 @@ video {
 }
 .x-media-footer {
   position: absolute;
+  z-index: 10;
   bottom: 14px;
   left: 0;
   right: 0;
@@ -4507,8 +4509,18 @@ video {
   max-width: none;
   display: flex;
   align-items: center;
-  gap: 8px;
-  margin: 0 0 8px;
+  justify-content: flex-start;
+  gap: 10px;
+  margin: 0 0 10px 4px;
+  text-align: left;
+}
+#gallery-waline .wl-login-info .wl-avatar {
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+#gallery-waline .wl-login-info .wl-login-nick {
+  font-size: 14px;
+  font-weight: 500;
 }
 #gallery-waline .wl-panel {
   margin: 0;
